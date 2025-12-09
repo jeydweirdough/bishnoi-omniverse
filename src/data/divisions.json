@@ -1,0 +1,27 @@
+[
+  {
+    "id": "pharma",
+    "title": "Bishnoi Pharmaceuticals",
+    "desc": "Global B2B partner for specialty and life‑saving medicines. Focus on oncology, biologics, critical care, and tender supplies—backed by robust sourcing, quality, and compliance."
+  },
+  {
+    "id": "hydroponics",
+    "title": "Bishnoi Hydroponics",
+    "desc": "Sustainable, soil‑less cultivation for premium export produce. Training programs for farmers, climate‑smart practices, and controlled‑environment farming."
+  },
+  {
+    "id": "dairy",
+    "title": "Bishnoi Dairy",
+    "desc": "Ethical, animal‑first dairy built on Bishnoi values. Clean nutrition, quality‑assured processing, and community livelihoods."
+  },
+  {
+    "id": "trust",
+    "title": "Naresh Bishnoi Trust",
+    "desc": "Social impact arm—education, farmer empowerment, rural healthcare support, and environmental stewardship."
+  },
+  {
+    "id": "future",
+    "title": "Future Ventures",
+    "desc": "Emerging plays in exports, agri‑tech and green initiatives—aligned with the Omniverse vision."
+  }
+]
